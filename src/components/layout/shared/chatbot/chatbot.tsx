@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useEffect, useRef, useState } from "react";
@@ -22,8 +21,6 @@ import {
   Zap,
 } from "lucide-react";
 import { useChatBotResponse } from "@/hooks";
-
-
 
 interface ChatMessage {
   id: string;
@@ -95,8 +92,7 @@ const ChatBot = () => {
               id: crypto.randomUUID(),
               role: "assistant",
               content:
-                response.data ||
-                "I couldn't find an answer. Please try again.",
+                response.data || "I couldn't find an answer. Please try again.",
               timestamp: new Date(),
             },
           ]);
@@ -137,8 +133,7 @@ const ChatBot = () => {
     });
 
   return (
-    <div className="fixed bottom-5 right-4 z-100 flex flex-col items-end gap-4 sm:bottom-7 sm:right-7">
-
+    <div className="fixed bottom-5 right-4 z-100 flex flex-col items-end gap-4 sm:bottom-7 sm:right-7 cursor-pointer">
       {/* Chat Window */}
       <AnimatePresence>
         {isOpen && (
@@ -155,7 +150,6 @@ const ChatBot = () => {
           >
             {/* Header */}
             <div className="relative isolate overflow-hidden bg-linear-to-br from-[#101d49] via-[#1649a5] to-[#0789a9] px-5 pb-5 pt-6 text-white sm:px-6">
-
               {/* Decorative gradient effects */}
               <div className="pointer-events-none absolute -right-16 -top-20 -z-10 h-64 w-64 rounded-full border border-white/10 bg-white/5" />
               <div className="pointer-events-none absolute -bottom-24 left-12 -z-10 h-52 w-52 rounded-full bg-cyan-400/20 blur-3xl" />
@@ -163,7 +157,6 @@ const ChatBot = () => {
 
               <div className="relative flex items-start justify-between gap-3">
                 <div className="flex items-center gap-3.5">
-
                   {/* AI Avatar */}
                   <div className="relative flex h-14 w-14 shrink-0 items-center justify-center rounded-[20px] border border-white/20 bg-white/15 shadow-lg backdrop-blur-xl">
                     <Bot size={30} strokeWidth={1.7} />
@@ -227,10 +220,7 @@ const ChatBot = () => {
               {/* Header Info */}
               <div className="relative mt-5 flex items-center justify-between gap-3 rounded-2xl border border-white/10 bg-white/10 px-4 py-3 backdrop-blur-md">
                 <div className="flex items-center gap-2.5">
-                  <ShieldCheck
-                    size={18}
-                    className="shrink-0 text-cyan-300"
-                  />
+                  <ShieldCheck size={18} className="shrink-0 text-cyan-300" />
 
                   <div>
                     <p className="text-xs font-semibold text-white">
@@ -248,7 +238,6 @@ const ChatBot = () => {
 
             {/* Chat Body */}
             <div className="sidebar-scrollbar flex-1 overflow-y-auto bg-linear-to-b from-slate-50 via-white to-blue-50/40 px-4 py-6 dark:from-[#101827] dark:via-[#111c2d] dark:to-[#14243a] sm:px-5">
-
               {/* Welcome Screen */}
               {messages.length === 0 && (
                 <motion.div
@@ -258,7 +247,6 @@ const ChatBot = () => {
                   className="flex min-h-full flex-col"
                 >
                   <div className="mb-7 text-center">
-
                     {/* Animated Welcome Icon */}
                     <motion.div
                       animate={{
@@ -310,7 +298,10 @@ const ChatBot = () => {
                   {/* Suggestions */}
                   <div className="mb-3 flex items-center justify-between">
                     <div className="flex items-center gap-2">
-                      <Sparkles size={15} className="text-blue-500 dark:text-cyan-400" />
+                      <Sparkles
+                        size={15}
+                        className="text-blue-500 dark:text-cyan-400"
+                      />
 
                       <span className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                         What can I help with?
@@ -402,9 +393,7 @@ const ChatBot = () => {
 
                       <div
                         className={`flex max-w-[84%] flex-col ${
-                          message.role === "user"
-                            ? "items-end"
-                            : "items-start"
+                          message.role === "user" ? "items-end" : "items-start"
                         }`}
                       >
                         <div
@@ -526,7 +515,6 @@ const ChatBot = () => {
 
       {/* Floating Chat Launcher */}
       <div className="relative">
-
         {/* Animated Glow */}
         {!isOpen && (
           <>
