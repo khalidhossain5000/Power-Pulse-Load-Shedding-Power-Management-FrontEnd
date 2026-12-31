@@ -328,7 +328,7 @@ const ChatBot = () => {
                           type="button"
                           onClick={() => sendMessage(item.question)}
                           disabled={isPending}
-                          className="group flex w-full items-center gap-3.5 rounded-2xl border border-slate-200/80 bg-white/90 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-blue-300 hover:bg-blue-50/70 hover:shadow-lg disabled:opacity-50 dark:border-slate-700/70 dark:bg-slate-800/60 dark:hover:border-cyan-500/50 dark:hover:bg-slate-800"
+                          className="group flex w-full cursor-pointer items-center gap-3.5 rounded-2xl border border-slate-200/80 bg-white/90 p-4 text-left shadow-sm transition-all duration-300 hover:-translate-y-0.5 hover:border-blue-300 hover:bg-blue-50/70 hover:shadow-lg disabled:cursor-not-allowed disabled:opacity-50 dark:border-slate-700/70 dark:bg-slate-800/60 dark:hover:border-cyan-500/50 dark:hover:bg-slate-800"
                         >
                           <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-linear-to-br from-blue-100 to-cyan-100 text-blue-600 transition-all duration-300 group-hover:from-blue-600 group-hover:to-cyan-500 group-hover:text-white dark:from-blue-500/15 dark:to-cyan-500/15 dark:text-cyan-400 dark:group-hover:from-blue-600 dark:group-hover:to-cyan-500 dark:group-hover:text-white">
                             <Icon size={22} />
