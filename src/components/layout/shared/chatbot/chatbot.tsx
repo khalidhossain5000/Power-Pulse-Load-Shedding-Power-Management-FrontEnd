@@ -133,7 +133,7 @@ const ChatBot = () => {
     });
 
   return (
-    <div className="fixed bottom-5 right-4 z-100 flex flex-col items-end gap-4 sm:bottom-7 sm:right-7 cursor-pointer">
+    <div className="fixed bottom-5 right-4 z-100 flex flex-col items-end gap-4 sm:bottom-7 sm:right-7 ">
       {/* Chat Window */}
       <AnimatePresence>
         {isOpen && (
@@ -210,7 +210,7 @@ const ChatBot = () => {
                     onClick={() => setIsOpen(false)}
                     title="Minimize chat"
                     aria-label="Minimize chat"
-                    className="rounded-xl p-2.5 text-white/70 transition hover:bg-white/15 hover:text-white"
+                    className="cursor-pointer rounded-xl p-2.5 text-white/70 transition hover:bg-white/15 hover:text-white"
                   >
                     <Minus size={20} />
                   </button>
@@ -558,7 +558,7 @@ const ChatBot = () => {
               type="button"
               onClick={() => setIsOpen(false)}
               aria-label="Close chatbot"
-              className="relative flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-slate-800 to-slate-950 text-white shadow-xl ring-4 ring-slate-500/10 transition dark:from-slate-700 dark:to-slate-900"
+              className="relative flex h-14 w-14 cursor-pointer items-center justify-center rounded-2xl bg-gradient-to-br from-slate-800 to-slate-950 text-white shadow-xl ring-4 ring-slate-500/10 transition dark:from-slate-700 dark:to-slate-900"
             >
               <X size={25} />
             </motion.button>
@@ -573,7 +573,7 @@ const ChatBot = () => {
               type="button"
               onClick={() => setIsOpen(true)}
               aria-label="Chat with PowerPulse AI"
-              className="group relative flex items-center gap-3 rounded-full border border-white/20 bg-gradient-to-r from-[#1649a5] via-blue-600 to-cyan-500 py-3 pl-3 pr-5 text-white shadow-[0_12px_35px_rgba(37,99,235,0.4)] ring-4 ring-blue-500/10 transition-all duration-300 hover:shadow-[0_15px_45px_rgba(37,99,235,0.5)]"
+              className="group relative flex cursor-pointer items-center gap-3 rounded-full border border-white/20 bg-gradient-to-r from-[#1649a5] via-blue-600 to-cyan-500 py-3 pl-3 pr-5 text-white shadow-[0_12px_35px_rgba(37,99,235,0.4)] ring-4 ring-blue-500/10 transition-all duration-300 hover:shadow-[0_15px_45px_rgba(37,99,235,0.5)]"
             >
               {/* Launcher Icon */}
               <div className="relative flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-white/20 bg-white/15 shadow-inner backdrop-blur-md">
