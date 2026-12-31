@@ -1,5 +1,6 @@
+"use client";
 
-import { ArrowRight, House, Zap } from "lucide-react";
+import { House, Zap } from "lucide-react";
 import Link from "next/link";
 
 const NotFoundPage = () => {
